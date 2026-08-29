@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Modern, data-driven Portfolio Template for Software Engineers, Full-Stack Developers, and Designers. Built with responsive glassmorphism aesthetic.">
+  <meta name="keywords" content="Portfolio Template, Web Developer, Full-Stack Engineer, UI/UX Designer, Frontend Developer, Modern Web Design">
+  <meta name="author" content="Alex Morgan">
+
+  <title>Alex Morgan — Senior Full-Stack Developer & Designer Portfolio</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500&family=Inter:wght@300;400;500;600;700&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Custom Design System & Styles -->
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- Ambient Animated Background Blobs -->
+  <div class="bg-ambient" aria-hidden="true">
+    <div class="bg-blob bg-blob-1"></div>
+    <div class="bg-blob bg-blob-2"></div>
+    <div class="bg-blob bg-blob-3"></div>
+  </div>
+
+  <!-- Header / Navigation Bar -->
+  <header class="header" id="header">
+    <div class="container nav-container">
+      <a href="#home" class="logo" aria-label="Portfolio Home">
+        <div class="logo-icon">&lt;/&gt;</div>
+        <span>Alex<span class="gradient-text">.dev</span></span>
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#experience" class="nav-link">Experience</a>
+        <a href="#services" class="nav-link">Services</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="theme-toggle-btn" id="themeToggleBtn" aria-label="Toggle dark/light mode">☀️</button>
+        <a href="#contact" class="btn-primary" style="padding:0.6rem 1.2rem; font-size:0.88rem;">Hire Me</a>
+        <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle navigation menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+      <div class="container">
+        <div class="hero-grid">
+          <div class="hero-content">
+            <div class="hero-status-pill" id="heroStatus">
+              <span class="status-dot"></span> Available for Remote & Freelance Roles
+            </div>
+            <h1 class="hero-title">
+              Hi, I'm <span class="gradient-text" id="heroName">Alex Morgan</span>
+            </h1>
+            <div class="typing-container">
+              I'm a <span id="heroTypingText"></span>
+            </div>
+            <p class="hero-bio" id="heroBio">
+              Passionate engineer and visual designer with over 6+ years of experience building modern web applications, scalable backend services, and pixel-perfect user interfaces.
+            </p>
+            <div class="hero-cta">
+              <a href="#projects" class="btn-primary">Explore Projects &rarr;</a>
+              <a href="#" class="btn-outline" id="heroResumeBtn" target="_blank" rel="noopener">Download Resume 📄</a>
+            </div>
+          </div>
+
+          <div class="hero-visual">
+            <div class="avatar-card-wrapper">
+              <div class="avatar-card">
+                <div class="avatar-image-box">
+                  <img src="assets/project-1.jpg" alt="Alex Morgan Avatar" id="heroAvatarImg">
+                </div>
+                <div style="text-align:center;">
+                  <h3 style="font-size:1.1rem;">Alex Morgan</h3>
+                  <p style="font-size:0.85rem; color:var(--text-muted);">Full-Stack Engineer & UI Specialist</p>
+                </div>
+              </div>
+              <div class="floating-pill pill-1">⚛️ React & Next.js</div>
+              <div class="floating-pill pill-2">🎨 UI/UX Design</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Key Stats Section -->
+    <section class="stats-section">
+      <div class="container">
+        <div class="stats-grid" id="statsContainer">
+          <!-- Dynamically Rendered by js/main.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+      <div class="container">
+        <div class="section-title-wrapper">
+          <span class="section-subtitle">Biography</span>
+          <h2 class="section-title">About <span class="gradient-text">Me</span></h2>
+        </div>
+
+        <div class="about-card">
+          <div class="about-tabs">
+            <button class="tab-btn active" data-tab="storyTab">My Story</button>
+            <button class="tab-btn" data-tab="eduTab">Education</button>
+            <button class="tab-btn" data-tab="certTab">Certifications</button>
+          </div>
+
+          <div class="tab-content active" id="storyTab">
+            <!-- Rendered by js/main.js -->
+          </div>
+          <div class="tab-content" id="eduTab">
+            <!-- Rendered by js/main.js -->
+          </div>
+          <div class="tab-content" id="certTab">
+            <!-- Rendered by js/main.js -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills-section">
+      <div class="container">
+        <div class="section-title-wrapper">
+          <span class="section-subtitle">Technical Stack</span>
+          <h2 class="section-title">Skills & <span class="gradient-text">Proficiency</span></h2>
+        </div>
+
+        <div class="skills-grid" id="skillsContainer">
+          <!-- Rendered by js/main.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects-section">
+      <div class="container">
+        <div class="section-title-wrapper">
+          <span class="section-subtitle">Selected Work</span>
+          <h2 class="section-title">Featured <span class="gradient-text">Projects</span></h2>
+        </div>
+
+        <!-- Filter Bar -->
+        <div class="project-filter-bar" id="projectFilterBar">
+          <!-- Rendered by js/main.js -->
+        </div>
+
+        <!-- Projects Grid -->
+        <div class="projects-grid" id="projectsGrid">
+          <!-- Rendered by js/main.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Career Experience Timeline Section -->
+    <section id="experience" class="experience-section">
+      <div class="container">
+        <div class="section-title-wrapper">
+          <span class="section-subtitle">Career Path</span>
+          <h2 class="section-title">Work <span class="gradient-text">Experience</span></h2>
+        </div>
+
+        <div class="timeline-container" id="timelineContainer">
+          <!-- Rendered by js/main.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services-section">
+      <div class="container">
+        <div class="section-title-wrapper">
+          <span class="section-subtitle">Offerings</span>
+          <h2 class="section-title">What I <span class="gradient-text">Do</span></h2>
+        </div>
+
+        <div class="services-grid" id="servicesGrid">
+          <!-- Rendered by js/main.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials-section">
+      <div class="container">
+        <div class="section-title-wrapper">
+          <span class="section-subtitle">Endorsements</span>
+          <h2 class="section-title">Client <span class="gradient-text">Testimonials</span></h2>
+        </div>
+
+        <div class="testimonials-grid" id="testimonialsGrid">
+          <!-- Rendered by js/main.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+      <div class="container">
+        <div class="section-title-wrapper">
+          <span class="section-subtitle">Get In Touch</span>
+          <h2 class="section-title">Let's Work <span class="gradient-text">Together</span></h2>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Left Info Card -->
+          <div class="contact-info-card">
+            <div>
+              <h3 style="font-size:1.4rem; margin-bottom:0.8rem;">Contact Information</h3>
+              <p style="color:var(--text-muted); font-size:0.95rem;">
+                Have a project in mind, a question, or an exciting role opportunity? Feel free to reach out anytime!
+              </p>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-icon">✉️</div>
+              <div>
+                <div class="contact-label">Email Address</div>
+                <div class="contact-value" id="contactEmailVal">alex.morgan@example.com</div>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-icon">📞</div>
+              <div>
+                <div class="contact-label">Phone / WhatsApp</div>
+                <div class="contact-value" id="contactPhoneVal">+1 (555) 234-5678</div>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-icon">📍</div>
+              <div>
+                <div class="contact-label">Location</div>
+                <div class="contact-value" id="contactAddressVal">San Francisco, CA</div>
+              </div>
+            </div>
+
+            <div>
+              <div class="contact-label" style="margin-bottom:0.6rem;">Social Profiles</div>
+              <div class="social-links" id="socialsContainer">
+                <!-- Rendered by js/main.js -->
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Form Card -->
+          <div class="contact-form-card">
+            <h3 style="font-size:1.4rem; margin-bottom:1.2rem;">Send Me a Message</h3>
+            
+            <form id="contactForm">
+              <div class="form-group">
+                <label class="form-label" for="formName">Your Name *</label>
+                <input type="text" id="formName" class="form-input" placeholder="e.g. Jane Doe" required>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="formEmail">Email Address *</label>
+                <input type="email" id="formEmail" class="form-input" placeholder="e.g. jane@company.com" required>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="formSubject">Subject</label>
+                <input type="text" id="formSubject" class="form-input" placeholder="e.g. Project Inquiry / Hiring Proposal">
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="formMessage">Message *</label>
+                <textarea id="formMessage" class="form-textarea" placeholder="Tell me about your project or inquiry..." required></textarea>
+              </div>
+
+              <button type="submit" class="btn-primary" style="width:100%; justify-content:center;">Send Message 🚀</button>
+
+              <div id="toastMsg" class="toast-msg"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Project Detail Modal -->
+  <div class="modal-overlay" id="projectModalOverlay" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-container" id="projectModalContainer">
+      <!-- Injected Dynamically by js/main.js -->
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <div class="logo">
+        <div class="logo-icon">&lt;/&gt;</div>
+        <span>Alex<span class="gradient-text">.dev</span></span>
+      </div>
+      <p style="font-size:0.9rem; color:var(--text-muted);">
+        &copy; <span id="currentYear">2026</span> Alex Morgan. All rights reserved. Crafted with passion & standard Web technologies.
+      </p>
+    </div>
+  </footer>
+
+  <!-- Back to Top Floating Button -->
+  <button class="back-to-top" id="backToTop" aria-label="Scroll back to top">↑</button>
+
+  <!-- Scripts -->
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
